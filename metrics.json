@@ -1,0 +1,19 @@
+{
+  "cutoff_us": -86401000000,
+  "validation_anchors": 66618,
+  "positive_anchors": 1238,
+  "NDCG@10": 0.1481304057856021,
+  "Recall@100": 0.3302181820813627,
+  "answer.csv": {
+    "rows": 31038,
+    "short": 1,
+    "bytes": 4157032,
+    "sha256": "18606ea3758a13440294e5ed7188fc9da9a56a4547d738aa654bee58d45e45f4"
+  },
+  "answer_extra.csv": {
+    "rows": 539098,
+    "short": 13,
+    "bytes": 72210509,
+    "sha256": "976ea50ea2773138d2c5cb60aa1c5b951a00c56048c24a4756569990bd107b51"
+  }
+}
